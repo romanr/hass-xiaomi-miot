@@ -2215,6 +2215,13 @@ DEVICE_CUSTOMIZES = {
         'brightness_for_on': None,  # Disable brightness-based state
         'brightness_for_off': None,  # Disable brightness-based state
     },
+    'yuemee.sensor_gas.56712': {
+        'chunk_coordinators': [
+            {'interval': 21, 'props': 'status'},
+            {'interval': 120, 'props': 'updown'},
+            {'interval': 300, 'props': 'read_log_data'},
+        ],
+    },
     'yunmi.kettle.*': {
         'button_actions': 'stop_work',
         'binary_sensor_properties': 'kettle_lifting',
